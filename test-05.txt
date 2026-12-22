@@ -1,3 +1,0 @@
-sample=alpha
-enabled=true
-count=5
